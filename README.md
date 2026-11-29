@@ -1,16 +1,18 @@
-# news_project_api_flutter
+# News App — Flutter
 
-A new Flutter project.
+A Flutter news app that pulls articles from a news API and renders them by category.
 
-## Getting Started
+**Stack:** Flutter · Dart · REST API
 
-This project is a starting point for a Flutter application.
+## What's inside
 
-A few resources to get you started if this is your first Flutter project:
+- HTTP service for the news API
+- Article list and article details screens
+- Loading and error states
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Running it
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
